@@ -1,0 +1,28 @@
+file,in_a,in_b,pixel_check,status
+001.tif,yes,yes,3/940800 values differ (0.00%),PIXELS DIFFER
+002.tif,yes,yes,identical,OK
+003.tif,yes,yes,387/695232 values differ (0.06%),PIXELS DIFFER
+004.tif,yes,yes,6/568512 values differ (0.00%),PIXELS DIFFER
+005.tif,yes,yes,identical,OK
+006.tif,yes,yes,identical,OK
+007.tif,yes,yes,identical,OK
+008.tif,yes,yes,165/1267776 values differ (0.01%),PIXELS DIFFER
+009.tif,yes,yes,3/1632000 values differ (0.00%),PIXELS DIFFER
+010.tif,yes,yes,identical,OK
+011.tif,yes,yes,171/1209600 values differ (0.01%),PIXELS DIFFER
+012.tif,yes,yes,753/1440000 values differ (0.05%),PIXELS DIFFER
+013.tif,yes,yes,6/2201856 values differ (0.00%),PIXELS DIFFER
+015.tif,yes,yes,identical,OK
+016.tif,yes,yes,identical,OK
+018.tif,yes,yes,15/940800 values differ (0.00%),PIXELS DIFFER
+019.tif,yes,yes,9/811200 values differ (0.00%),PIXELS DIFFER
+020.tif,yes,yes,identical,OK
+022.tif,yes,yes,identical,OK
+023.tif,yes,yes,3/762048 values differ (0.00%),PIXELS DIFFER
+024.tif,yes,yes,identical,OK
+025.tif,yes,yes,identical,OK
+026.tif,yes,yes,12/1327104 values differ (0.00%),PIXELS DIFFER
+027.tif,yes,yes,165/786432 values differ (0.02%),PIXELS DIFFER
+028.tif,yes,yes,588/1787904 values differ (0.03%),PIXELS DIFFER
+029.tif,yes,yes,identical,OK
+030.tif,yes,yes,177/1093440 values differ (0.02%),PIXELS DIFFER

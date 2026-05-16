@@ -1,0 +1,14 @@
+# NVCC     = nvcc
+# CFLAGS   = -O2 -arch=sm_75        # change sm_75 to match your GPU (sm_86 for RTX 30xx, sm_89 for RTX 40xx)
+# LDFLAGS  = -ltiff -lm
+
+# TARGET   = jpeg_cuda
+# SRCS     = jpeg.cu jpeg_cuda.cu
+
+# all: $(TARGET)
+
+# $(TARGET): $(SRCS) jpeg.h
+# 	$(NVCC) $(CFLAGS) $(SRCS) -o $(TARGET) $(LDFLAGS)
+
+# clean:
+# 	rm -f $(TARGET)
